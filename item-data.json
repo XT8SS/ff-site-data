@@ -461,7 +461,7 @@
         "Tomb Prowler Hat": {
             "slot": "head",
             "stats": {
-                "armor": 12,
+                "armor": 8,
                 "rangedDmg": 40
             },
             "cost": {
@@ -4192,7 +4192,7 @@
         "Tomb Prowler Legs": {
             "slot": "legs",
             "stats": {
-                "armor": 22,
+                "armor": 14,
                 "rangedDmg": 40
             },
             "cost": {
